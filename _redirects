@@ -1,0 +1,5 @@
+# Keep the current Netlify URLs working when this repo is the deploy source.
+/home.dc      /Home.dc.html      200
+/training.dc  /Training.dc.html  200
+/partners.dc  /Partners.dc.html  200
+/enroll.dc    /Enroll.dc.html    200
